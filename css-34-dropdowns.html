@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CSS Dropdowns</title>
+
+<style>
+
+.dropdown{
+position:relative;
+display:inline-block;
+}
+
+.dropdown-content{
+display:none;
+position:absolute;
+background:#f1f1f1;
+min-width:160px;
+padding:12px;
+}
+
+.dropdown:hover .dropdown-content{
+display:block;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dropdown">
+
+<button>Menú</button>
+
+<div class="dropdown-content">
+
+<p>Opción 1</p>
+<p>Opción 2</p>
+<p>Opción 3</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
